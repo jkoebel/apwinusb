@@ -1,0 +1,2 @@
+# Built files and the CRLF ini ship byte for byte
+shim/dist/* -text

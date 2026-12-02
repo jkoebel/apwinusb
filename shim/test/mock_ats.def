@@ -1,0 +1,36 @@
+; The 28 exports of ATS 1.60 SP1's apio.dll, plus test hooks.
+LIBRARY apio.dll
+EXPORTS
+    ap_GetBatchData
+    ap_any_ready
+    ap_block_write_tx
+    ap_check_att
+    ap_flush_rx
+    ap_get_ifacename
+    ap_get_pciaddr
+    ap_hv
+    ap_readEEprom16
+    ap_read_array
+    ap_read_byte
+    ap_read_dsp_addr
+    ap_read_rx
+    ap_read_triple
+    ap_read_word
+    ap_reset
+    ap_restore_connection
+    ap_sendEEOpcode
+    ap_setup_pci
+    ap_write_8bit_array
+    ap_write_array
+    ap_write_byte
+    ap_write_to_dsp_addr
+    ap_write_triple
+    ap_write_tx
+    ap_write_word
+    ap_xilinx_block_download
+    dsp_any_ready
+    mock_log
+    mock_clear
+    mock_set_iface
+    mock_set_reg
+    mock_setups

@@ -1,0 +1,28 @@
+// Version resource, so Explorer's Properties > Details shows which apio.dll
+// is installed: this shim, AP's original, or the s1usb adapter's.
+#include <winver.h>
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION     0,2,1,0
+PRODUCTVERSION  0,2,1,0
+FILEOS          VOS_NT_WINDOWS32
+FILETYPE        VFT_DLL
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName",      "Retrovoltage"
+            VALUE "FileDescription",  "APWIN 2.24 apio.dll shim for the USB-APIB interface"
+            VALUE "FileVersion",      "0.2.1"
+            VALUE "InternalName",     "apio_shim"
+            VALUE "OriginalFilename", "apio.dll"
+            VALUE "ProductName",      "ApWin Interface Shim for USB-APIB"
+            VALUE "ProductVersion",   "0.2.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

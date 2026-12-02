@@ -1,0 +1,59 @@
+; Export table of the stand-in apio.dll.
+;
+; These are the 48 names, with the same ordinals, that APWIN 2.24's own
+; apio.dll exports. s1dll.dll imports 23 of them and s2dll.dll 27; the
+; CApibLog names and ap_set_pciaddr are there for anything else in APWIN
+; that might import them. All are __cdecl. The CApibLog names are MSVC
+; decorations of static member functions, so they are bound to plain C
+; functions here.
+
+LIBRARY apio.dll
+EXPORTS
+    "?ClearLog@CApibLog@@SAXXZ"                   = apiblog_clear_log         @1
+    "?GetLogAddress@CApibLog@@SAGH@Z"             = apiblog_get_log_address   @2
+    "?GetLogName@CApibLog@@SA?AW4LOGTYPE@1@H@Z"   = apiblog_get_log_name      @3
+    "?GetLogSize@CApibLog@@SAHXZ"                 = apiblog_get_log_size      @4
+    "?GetLogString@CApibLog@@SAPADH@Z"            = apiblog_get_log_string    @5
+    "?GetStatusString@CApibLog@@SAPADXZ"          = apiblog_get_status_string @6
+    "?GetTypeString@CApibLog@@SAPADH@Z"           = apiblog_get_type_string   @7
+    "?LogComment@CApibLog@@SAXPAD@Z"              = apiblog_log_comment       @8
+    "?LogComment@CApibLog@@SAXPADH@Z"             = apiblog_log_comment2      @9
+    "?LogEnterSection@CApibLog@@SAXPAD@Z"         = apiblog_log_enter_section @10
+    "?LogExitSection@CApibLog@@SAXPAD@Z"          = apiblog_log_exit_section  @11
+    "?SetLogZeroTime@CApibLog@@SAXH@Z"            = apiblog_set_log_zero_time @12
+    "?SetRunning@CApibLog@@SA_N_N@Z"              = apiblog_set_running       @13
+    "?SetStopWhenFull@CApibLog@@SA_N_N@Z"         = apiblog_set_stop_when_full @14
+    "?SetTriggerAddr@CApibLog@@SAHH@Z"            = apiblog_set_trigger_addr  @15
+    "?SetTriggerData@CApibLog@@SAHH@Z"            = apiblog_set_trigger_data  @16
+    "?SetTriggerModule@CApibLog@@SAHH@Z"          = apiblog_set_trigger_module @17
+    "?SetTriggerString@CApibLog@@SAXPBD@Z"        = apiblog_set_trigger_string @18
+    "?SetTriggerType@CApibLog@@SAHW4LOGTYPE@1@@Z" = apiblog_set_trigger_type  @19
+    ap_any_ready                    @20
+    ap_block_write_tx               @21
+    ap_check_att                    @22
+    ap_check_pfail                  @23
+    ap_flush_rx                     @24
+    ap_get_pciaddr                  @25
+    ap_getpcitypeandaddress         @26
+    ap_hv                           @27
+    ap_read_array                   @28
+    ap_read_byte                    @29
+    ap_read_dsp_addr                @30
+    ap_read_rx                      @31
+    ap_read_triple                  @32
+    ap_read_word                    @33
+    ap_reset                        @34
+    ap_retrievepcitypeandaddress    @35
+    ap_set_pciaddr                  @36
+    ap_setpcitypeandaddress         @37
+    ap_setup_pci                    @38
+    ap_write_8bit_array             @39
+    ap_write_addr                   @40
+    ap_write_array                  @41
+    ap_write_byte                   @42
+    ap_write_to_dsp_addr            @43
+    ap_write_triple                 @44
+    ap_write_tx                     @45
+    ap_write_word                   @46
+    ap_xilinx_block_download        @47
+    dsp_any_ready                   @48
